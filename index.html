@@ -1,149 +1,294 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BS Web Studio — criação de sites profissionais, cardápios digitais e páginas para negócios.">
-  <meta name="theme-color" content="#080d18">
-  <title>BS Web Studio | Sites que conectam negócios</title>
+  <meta name="description" content="BS Web Studio - Criação de sites profissionais, cardápios digitais e páginas para empresas.">
+  <title>BS Web Studio | Sites Profissionais</title>
+  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <div class="site-shell">
-    <header class="header">
-      <a class="brand" href="#inicio" aria-label="BS Web Studio, início">
-        <span class="brand-mark">BS<span>.</span></span>
-        <span class="brand-name">WEB <b>STUDIO</b></span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-      <nav class="nav" id="nav">
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo">BS<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        ☰
+      </button>
+
+      <nav class="nav" id="navMenu">
         <a href="#inicio">Início</a>
         <a href="#servicos">Serviços</a>
         <a href="#projetos">Projetos</a>
         <a href="#sobre">Sobre</a>
-        <a class="nav-cta" href="#contato">Fale comigo <span>↗</span></a>
+        <a href="#contato" class="nav-contact">Fale conosco</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero section" id="inicio">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="pulse"></span> SOLUÇÕES DIGITAIS PARA NEGÓCIOS</div>
-          <h1>Sua empresa merece<br>um site <span class="gradient-text">à altura.</span></h1>
-          <p class="hero-lead">Criamos experiências digitais modernas para apresentar seu negócio, destacar seus serviços e facilitar o contato com seus clientes.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contato">Quero meu site <span>↗</span></a>
-            <a class="button button-ghost" href="#projetos">Conhecer projetos</a>
-          </div>
-          <div class="hero-note"><span class="note-line"></span> DESIGN • TECNOLOGIA • RESULTADOS</div>
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+
+      <div class="container hero-content">
+        <span class="tag">BS WEB STUDIO · SOLUÇÕES DIGITAIS</span>
+
+        <h1>
+          Sua empresa merece um site
+          <span>à altura.</span>
+        </h1>
+
+        <p>
+          Criamos sites modernos, profissionais e responsivos
+          para destacar sua empresa e conquistar novos clientes.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contato" class="btn btn-primary">Solicitar orçamento ↗</a>
+          <a href="#projetos" class="btn btn-outline">Ver projetos</a>
         </div>
-        <div class="hero-art" aria-label="Ilustração abstrata de interface digital">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="glow"></div>
-          <div class="mock-window">
-            <div class="mock-top"><i></i><i></i><i></i><span>bswebstudio.com</span></div>
-            <div class="mock-content">
-              <div class="mock-label">PRESENÇA DIGITAL</div>
-              <div class="mock-title">Ideias que<br><b>ganham forma.</b></div>
-              <div class="mock-line"></div>
-              <div class="mock-blocks"><span></span><span></span><span></span></div>
-              <div class="mock-button"></div>
+
+        <div class="hero-info">
+          <div>
+            <strong>100%</strong>
+            <span>Personalizado</span>
+          </div>
+          <div>
+            <strong>Mobile</strong>
+            <span>Responsivo</span>
+          </div>
+          <div>
+            <strong>Digital</strong>
+            <span>Para seu negócio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section-heading">
+          <span class="tag">O QUE FAZEMOS</span>
+          <h2>Soluções para colocar sua empresa <span>no digital.</span></h2>
+          <p>Seu negócio mais profissional, acessível e preparado para crescer.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-icon">⌘</div>
+            <h3>Sites profissionais</h3>
+            <p>Apresente sua empresa na internet com um site moderno e personalizado.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">☷</div>
+            <h3>Cardápios digitais</h3>
+            <p>Mostre seus produtos, preços e opções de pedidos de forma organizada.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">↗</div>
+            <h3>Landing pages</h3>
+            <p>Páginas estratégicas para divulgar serviços, produtos e promoções.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="projetos">
+      <div class="container">
+        <div class="section-heading">
+          <span class="tag">NOSSO PORTFÓLIO</span>
+          <h2>Projetos que <span>ganham vida.</span></h2>
+          <p>Conheça alguns projetos desenvolvidos pela BS Web Studio.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-preview pizza-preview">
+              <span class="preview-label">CARDÁPIO DIGITAL</span>
+              <div class="preview-content">
+                <span class="preview-symbol">🍕</span>
+                <h3>Paraíso da Pizza</h3>
+                <p>Cardápio e pedidos online</p>
+              </div>
             </div>
-          </div>
-          <div class="floating-tag tag-top"> <span>✦</span> Design moderno</div>
-          <div class="floating-tag tag-bottom"><span class="tag-dot"></span> Feito para celular</div>
-          <div class="hero-symbol">BS<span>.</span></div>
-        </div>
-      </section>
 
-      <section class="trust-strip">
-        <span>SEU NEGÓCIO ONLINE</span><b></b><span>VISUAL PROFISSIONAL</span><b></b><span>CONTATO SIMPLIFICADO</span>
-      </section>
+            <div class="project-info">
+              <span class="project-category">RESTAURANTE · DELIVERY</span>
+              <h3>Paraíso da Pizza</h3>
+              <p>
+                Um cardápio digital para apresentar produtos
+                e facilitar pedidos pelo WhatsApp.
+              </p>
+              <a
+                href="https://uthtfnuec.github.io/paraiso-da-pizza/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link">
+                Conhecer projeto ↗
+              </a>
+            </div>
+          </article>
 
-      <section class="section services" id="servicos">
-        <div class="section-heading">
-          <div><div class="eyebrow">O QUE FAZEMOS</div><h2>Seu negócio, <span class="gradient-text">bem apresentado.</span></h2></div>
-          <p>Ferramentas digitais práticas, pensadas para valorizar sua marca e deixar mais fácil para o cliente encontrar você.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <div class="service-icon">⌘</div><span class="card-number">01 / SITES</span>
-            <h3>Sites profissionais</h3><p>Uma página para apresentar sua empresa, seus diferenciais e seus canais de atendimento.</p>
-            <a href="#contato">Quero saber mais <span>↗</span></a>
-          </article>
-          <article class="service-card featured">
-            <div class="service-icon">▤</div><span class="card-number">02 / CARDÁPIOS</span>
-            <h3>Cardápios digitais</h3><p>Produtos, categorias e informações organizadas, com pedidos encaminhados ao WhatsApp.</p>
-            <a href="#contato">Quero saber mais <span>↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">◈</div><span class="card-number">03 / LANDING PAGES</span>
-            <h3>Páginas comerciais</h3><p>Páginas objetivas para divulgar serviços, campanhas, portfólios e formas de contato.</p>
-            <a href="#contato">Quero saber mais <span>↗</span></a>
-          </article>
-        </div>
-      </section>
-
-      <section class="section projects" id="projetos">
-        <div class="section-heading">
-          <div><div class="eyebrow">PORTFÓLIO</div><h2>Projetos em <span class="gradient-text">destaque.</span></h2></div>
-          <p>Alguns exemplos de projetos e conceitos desenvolvidos pela BS Web Studio.</p>
-        </div>
-        <div class="project-grid">
           <article class="project-card">
-            <div class="project-preview pizza-preview"><div class="preview-brand">PARAÍSO<span> DA PIZZA</span></div><div class="pizza-circle">🍕</div><div class="preview-menu">CARDÁPIO DIGITAL <i>•</i> PEDIDOS ONLINE</div></div>
-            <div class="project-info"><div><span class="project-type">CARDÁPIO DIGITAL</span><h3>Paraíso da Pizza</h3></div><span class="project-arrow">↗</span></div>
-            <p>Conceito de cardápio digital com pedido direcionado ao WhatsApp.</p>
+            <div class="project-preview nails-preview">
+              <span class="preview-label">SITE INSTITUCIONAL</span>
+              <div class="preview-content">
+                <span class="preview-symbol">✦</span>
+                <h3>Ingrid Nails Studio</h3>
+                <p>Beleza e apresentação profissional</p>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <span class="project-category">BELEZA · AGENDAMENTOS</span>
+              <h3>Ingrid Nails Studio</h3>
+              <p>
+                Um site para apresentar serviços,
+                inspirações e facilitar o contato para agendamentos.
+              </p>
+              <a
+                href="https://uthtfnuec.github.io/ingrid-nails-studio/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link">
+                Conhecer projeto ↗
+              </a>
+            </div>
           </article>
-          <article class="project-card">
-            <div class="project-preview nails-preview"><div class="nails-kicker">BELEZA & CUIDADO</div><div class="nails-name">Ingrid<br><i>Nails Studio</i></div><div class="nails-line"></div><div class="nails-foot">AGENDE SEU HORÁRIO</div></div>
-            <div class="project-info"><div><span class="project-type">SITE INSTITUCIONAL</span><h3>Ingrid Nails Studio</h3></div><span class="project-arrow">↗</span></div>
-            <p>Apresentação de serviços, galeria de inspiração e contato para agendamentos.</p>
-          </article>
-        </div>
-        <p class="portfolio-note">Os itens acima são apresentados como projetos de portfólio/conceitos. Peça informações sobre cada trabalho.</p>
-      </section>
 
-      <section class="about-section" id="sobre">
-        <div class="section about">
-          <div class="about-graphic"><div class="about-ring"></div><div class="about-monogram">BS<span>.</span></div><div class="about-caption">IDEIAS • DESIGN • WEB</div></div>
-          <div class="about-copy"><div class="eyebrow">SOBRE A BS WEB STUDIO</div><h2>Presença digital sem complicação.</h2>
-            <p>A BS Web Studio ajuda pequenos negócios e profissionais a apresentarem seus serviços na internet com clareza, personalidade e praticidade.</p>
-            <p>Cada projeto é pensado para funcionar bem no celular e facilitar o caminho entre conhecer seu negócio e entrar em contato.</p>
-            <a class="text-link" href="#contato">Vamos conversar sobre seu projeto <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="container about-content">
+        <div class="about-decoration">
+          <div class="about-logo">BS<span>.</span></div>
+          <span>IDEIAS QUE VIRAM PROJETOS</span>
+        </div>
+
+        <div class="about-text">
+          <span class="tag">SOBRE A BS</span>
+          <h2>Transformamos ideias em <span>presença digital.</span></h2>
+          <p>
+            A BS Web Studio desenvolve soluções digitais para
+            empresas e empreendedores que desejam apresentar
+            melhor seus negócios na internet.
+          </p>
+          <p>
+            Nosso objetivo é criar experiências modernas,
+            funcionais e pensadas para cada cliente.
+          </p>
+          <a href="#contato" class="btn btn-primary">Vamos conversar ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="section-heading">
+          <span class="tag">FALE CONOSCO</span>
+          <h2>Vamos criar seu próximo <span>projeto?</span></h2>
+          <p>Conte um pouco sobre sua ideia. Vamos conversar pelo WhatsApp.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Seu nome</label>
+            <input type="text" id="name" placeholder="Digite seu nome" required>
           </div>
-        </div>
-      </section>
 
-      <section class="section contact" id="contato">
-        <div class="contact-panel">
-          <div class="contact-copy"><div class="eyebrow">VAMOS TIRAR SUA IDEIA DO PAPEL?</div><h2>Seu próximo site<br>começa com uma <span class="gradient-text">conversa.</span></h2>
-            <p>Conte um pouco sobre seu negócio. Vamos conversar e entender o que faz sentido para você.</p>
-            <div class="contact-detail"><span class="contact-icon">✉</span><div><small>ATENDIMENTO DIRETO</small><b>WhatsApp</b></div></div>
+          <div class="form-group">
+            <label for="business">Nome da empresa</label>
+            <input type="text" id="business" placeholder="Nome do seu negócio">
           </div>
-          <form class="contact-form" id="contactForm">
-            <label for="name">Seu nome</label><input id="name" name="name" type="text" placeholder="Como podemos te chamar?" required>
-            <label for="business">Nome do negócio</label><input id="business" name="business" type="text" placeholder="Nome da sua empresa (opcional)">
-            <label for="service">O que você procura?</label>
-            <select id="service" name="service"><option>Site profissional</option><option>Cardápio digital</option><option>Landing page</option><option>Quero tirar uma dúvida</option></select>
-            <label for="message">Conte um pouco sobre sua ideia</label><textarea id="message" name="message" rows="3" placeholder="O que você gostaria de criar?"></textarea>
-            <button class="button button-primary submit-button" type="submit">Enviar pelo WhatsApp <span>↗</span></button>
-            <small class="form-privacy">Ao enviar, o WhatsApp será aberto com sua mensagem pronta. Você poderá revisar antes de enviar.</small>
-          </form>
-        </div>
-      </section>
-    </main>
 
-    <footer class="footer">
-      <a class="brand" href="#inicio"><span class="brand-mark">BS<span>.</span></span><span class="brand-name">WEB <b>STUDIO</b></span></a>
-      <span>© <span id="year"></span> BS Web Studio. Todos os direitos reservados.</span>
-      <a href="#inicio">Voltar ao topo ↑</a>
-    </footer>
-  </div>
-  <a class="whatsapp-float" id="whatsappFloat" href="#" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">☏</a>
-  <script src="script.js"></script>
+          <div class="form-group">
+            <label for="service">O que você precisa?</label>
+            <select id="service" required>
+              <option value="">Selecione uma opção</option>
+              <option>Site profissional</option>
+              <option>Cardápio digital</option>
+              <option>Landing page</option>
+              <option>Outro projeto</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Conte sua ideia</label>
+            <textarea id="message" rows="4" placeholder="Descreva o que você precisa..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary submit-btn">
+            Enviar pelo WhatsApp ↗
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#inicio" class="logo">BS<span>.</span></a>
+      <p>© 2026 BS Web Studio. Todos os direitos reservados.</p>
+      <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/5563991163340"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Fale conosco pelo WhatsApp">
+    W
+  </a>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".nav a").forEach(link => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+      });
+    });
+
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const business = document.getElementById("business").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
+
+      const text =
+        "Olá! Vim pelo site da BS Web Studio.%0A%0A" +
+        "Nome: " + encodeURIComponent(name) + "%0A" +
+        "Empresa: " + encodeURIComponent(business || "Não informado") + "%0A" +
+        "Serviço: " + encodeURIComponent(service) + "%0A" +
+        "Ideia: " + encodeURIComponent(message || "Gostaria de conversar sobre um projeto.");
+
+      window.open("https://wa.me/5563991163340?text=" + text, "_blank");
+    });
+  </script>
+
 </body>
 </html>
